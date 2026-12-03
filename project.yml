@@ -1,0 +1,26 @@
+name: SussurroApp
+options:
+  bundleIdPrefix: com.sussurro
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+targets:
+  SussurroApp:
+    type: application
+    platform: iOS
+    sources:
+      - path: SussurroApp
+        excludes:
+          - "App/Info.plist"
+    resources:
+      - path: SussurroApp/Resources
+    info:
+      path: SussurroApp/App/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sussurro.app
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        ENABLE_PREVIEWS: true
